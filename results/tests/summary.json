@@ -1,0 +1,618 @@
+[
+  {
+    "test": "diag_1.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "diag_1.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "diag_1.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "diag_1.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "diag_17.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 1.9482499984510313e-16,
+    "relative_error": 1.591361924574322e-16,
+    "passed": true,
+    "direct_error": 1.503695677971708e-16
+  },
+  {
+    "test": "diag_17.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 1.9482499984510313e-16,
+    "relative_error": 1.591361924574322e-16,
+    "passed": true,
+    "direct_error": 1.503695677971708e-16
+  },
+  {
+    "test": "diag_17.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 1.9482499984510313e-16,
+    "relative_error": 1.591361924574322e-16,
+    "passed": true,
+    "direct_error": 1.503695677971708e-16
+  },
+  {
+    "test": "diag_17.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 2.6465523317338554e-16,
+    "relative_error": 1.753595432547964e-16,
+    "passed": true,
+    "direct_error": 1.72761480468739e-16
+  },
+  {
+    "test": "diag_17.csr",
+    "method": "pthread",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 2.8193662041147006e-16,
+    "relative_error": 1.8044348135660498e-16,
+    "passed": true,
+    "direct_error": 1.8293247453875366e-16
+  },
+  {
+    "test": "diag_17.csr",
+    "method": "openmp",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 2.6477799556104976e-16,
+    "relative_error": 1.72761480468739e-16,
+    "passed": true,
+    "direct_error": 1.753595432547964e-16
+  },
+  {
+    "test": "diag_17.csr",
+    "method": "c_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 2.8193662041147006e-16,
+    "relative_error": 1.8044348135660498e-16,
+    "passed": true,
+    "direct_error": 1.8293247453875366e-16
+  },
+  {
+    "test": "diag_17.csr",
+    "method": "python_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 2.8193662041147006e-16,
+    "relative_error": 1.8044348135660498e-16,
+    "passed": true,
+    "direct_error": 1.8293247453875366e-16
+  },
+  {
+    "test": "hand_2.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "hand_2.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "hand_2.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "hand_2.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "hand_2.csr",
+    "method": "pthread",
+    "workers": 2,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "hand_2.csr",
+    "method": "openmp",
+    "workers": 2,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "hand_2.csr",
+    "method": "c_mpi",
+    "workers": 2,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "hand_2.csr",
+    "method": "python_mpi",
+    "workers": 2,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "irregular_31.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 7.194892526737134e-11,
+    "relative_error": 5.547213604457491e-11,
+    "passed": true,
+    "direct_error": 5.5472198354980694e-11
+  },
+  {
+    "test": "irregular_31.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 7.194892526737134e-11,
+    "relative_error": 5.547213604457491e-11,
+    "passed": true,
+    "direct_error": 5.5472198354980694e-11
+  },
+  {
+    "test": "irregular_31.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 7.194892526737134e-11,
+    "relative_error": 5.547213604457491e-11,
+    "passed": true,
+    "direct_error": 5.5472198354980694e-11
+  },
+  {
+    "test": "irregular_31.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 7.194892414492533e-11,
+    "relative_error": 5.547214683301321e-11,
+    "passed": true,
+    "direct_error": 5.5472209143380126e-11
+  },
+  {
+    "test": "irregular_31.csr",
+    "method": "pthread",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 7.194891192097765e-11,
+    "relative_error": 5.547212169836462e-11,
+    "passed": true,
+    "direct_error": 5.54721840088857e-11
+  },
+  {
+    "test": "irregular_31.csr",
+    "method": "openmp",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 7.194895539098905e-11,
+    "relative_error": 5.5472146146824554e-11,
+    "passed": true,
+    "direct_error": 5.547220845701539e-11
+  },
+  {
+    "test": "irregular_31.csr",
+    "method": "c_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 7.194891192097765e-11,
+    "relative_error": 5.547212169836462e-11,
+    "passed": true,
+    "direct_error": 5.54721840088857e-11
+  },
+  {
+    "test": "irregular_31.csr",
+    "method": "python_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 7.194891192097765e-11,
+    "relative_error": 5.547212169836462e-11,
+    "passed": true,
+    "direct_error": 5.54721840088857e-11
+  },
+  {
+    "test": "malformed.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "malformed.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "malformed.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "malformed.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "malformed.csr",
+    "method": "pthread",
+    "workers": 2,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "malformed.csr",
+    "method": "openmp",
+    "workers": 2,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "malformed.csr",
+    "method": "c_mpi",
+    "workers": 2,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "malformed.csr",
+    "method": "python_mpi",
+    "workers": 2,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "negative_curvature.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "negative_curvature.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "negative_curvature.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 4,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "negative_curvature.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 2,
+    "passed": true,
+    "expected_rejection": true
+  },
+  {
+    "test": "poisson2d_7.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 9.338743252011224e-16,
+    "relative_error": 2.862192105492834e-16,
+    "passed": true,
+    "direct_error": 4.674214501838837e-16
+  },
+  {
+    "test": "poisson2d_7.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 9.338743252011224e-16,
+    "relative_error": 2.862192105492834e-16,
+    "passed": true,
+    "direct_error": 4.674214501838837e-16
+  },
+  {
+    "test": "poisson2d_7.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 9.338743252011224e-16,
+    "relative_error": 2.862192105492834e-16,
+    "passed": true,
+    "direct_error": 4.674214501838837e-16
+  },
+  {
+    "test": "poisson2d_7.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 8.18640019557681e-16,
+    "relative_error": 2.638706327050391e-16,
+    "passed": true,
+    "direct_error": 4.25415252883362e-16
+  },
+  {
+    "test": "poisson2d_7.csr",
+    "method": "pthread",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 7.989542252705154e-16,
+    "relative_error": 2.5317120363601143e-16,
+    "passed": true,
+    "direct_error": 4.521577917003386e-16
+  },
+  {
+    "test": "poisson2d_7.csr",
+    "method": "openmp",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 6.638067620545767e-16,
+    "relative_error": 2.302135826053665e-16,
+    "passed": true,
+    "direct_error": 4.2013317965709597e-16
+  },
+  {
+    "test": "poisson2d_7.csr",
+    "method": "c_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 7.989542252705154e-16,
+    "relative_error": 2.5317120363601143e-16,
+    "passed": true,
+    "direct_error": 4.521577917003386e-16
+  },
+  {
+    "test": "poisson2d_7.csr",
+    "method": "python_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 7.196976403044295e-16,
+    "relative_error": 2.554132423482417e-16,
+    "passed": true,
+    "direct_error": 4.549482282308368e-16
+  },
+  {
+    "test": "tridiag_17.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 2.30424800541662e-15,
+    "relative_error": 7.911211484545082e-16,
+    "passed": true,
+    "direct_error": 5.174111729823529e-16
+  },
+  {
+    "test": "tridiag_17.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 2.30424800541662e-15,
+    "relative_error": 7.911211484545082e-16,
+    "passed": true,
+    "direct_error": 5.174111729823529e-16
+  },
+  {
+    "test": "tridiag_17.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 2.30424800541662e-15,
+    "relative_error": 7.911211484545082e-16,
+    "passed": true,
+    "direct_error": 5.174111729823529e-16
+  },
+  {
+    "test": "tridiag_17.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 1.8863037618433956e-15,
+    "relative_error": 6.443121037526502e-16,
+    "passed": true,
+    "direct_error": 3.5710793750072947e-16
+  },
+  {
+    "test": "tridiag_17.csr",
+    "method": "pthread",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 2.646822236964112e-15,
+    "relative_error": 6.436098560194565e-16,
+    "passed": true,
+    "direct_error": 3.8040826001133437e-16
+  },
+  {
+    "test": "tridiag_17.csr",
+    "method": "openmp",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 1.323411118482056e-15,
+    "relative_error": 2.498126880241313e-16,
+    "passed": true,
+    "direct_error": 1.8293247453875374e-16
+  },
+  {
+    "test": "tridiag_17.csr",
+    "method": "c_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 2.646822236964112e-15,
+    "relative_error": 6.436098560194565e-16,
+    "passed": true,
+    "direct_error": 3.8040826001133437e-16
+  },
+  {
+    "test": "tridiag_17.csr",
+    "method": "python_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 2.646822236964112e-15,
+    "relative_error": 6.436098560194565e-16,
+    "passed": true,
+    "direct_error": 3.8040826001133437e-16
+  },
+  {
+    "test": "zero_17.csr",
+    "method": "pthread",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "zero_17.csr",
+    "method": "openmp",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "zero_17.csr",
+    "method": "c_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "zero_17.csr",
+    "method": "python_mpi",
+    "workers": 1,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "zero_17.csr",
+    "method": "pthread",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "zero_17.csr",
+    "method": "openmp",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "zero_17.csr",
+    "method": "c_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  },
+  {
+    "test": "zero_17.csr",
+    "method": "python_mpi",
+    "workers": 3,
+    "exit_code": 0,
+    "relative_residual": 0.0,
+    "relative_error": 0.0,
+    "passed": true,
+    "direct_error": 0.0
+  }
+]

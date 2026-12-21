@@ -1,5 +1,6 @@
 from __future__ import print_function
 import sys
+from halo import Halo
 import json
 import math
 import numpy as np
@@ -81,13 +82,14 @@ def main():
     r = local_b.copy()
     p = r.copy()
     all_p = np.empty(n, dtype=np.float64)
+    halo = Halo(comm, local_ci, displs, counts)
     comm.Barrier()
     start = MPI.Wtime()
     rr = gdot(r, r)
     scale = math.sqrt(rr) if rr > 0 else 1.0
     it = 0
     while math.sqrt(rr) > tol*scale and it < maxit:
-        comm.Allgatherv(p, [all_p, counts, displs, MPI.DOUBLE])
+        halo.exchange(p, all_p)
         q = a.dot(all_p)
         pq = gdot(p, q)
         if not np.isfinite(pq) or pq <= 0 or not np.isfinite(rr):
@@ -104,6 +106,7 @@ def main():
         p += r
         rr = nr
     elapsed = comm.reduce(MPI.Wtime()-start, op=MPI.MAX, root=0)
+    halo.close()
     comm.Allgatherv(x, [all_p, counts, displs, MPI.DOUBLE])
     residual = a.dot(all_p)-local_b
     res = math.sqrt(gdot(residual, residual))/scale

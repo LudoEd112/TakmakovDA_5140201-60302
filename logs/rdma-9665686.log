@@ -1,0 +1,876 @@
+n02p001
+# UCT version=1.5.0 revision 02078b9
+# configured with: --build=x86_64-redhat-linux-gnu --host=x86_64-redhat-linux-gnu --program-prefix= --disable-dependency-tracking --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/libexec --localstatedir=/var --sharedstatedir=/var/lib --mandir=/usr/share/man --infodir=/usr/share/info --disable-optimizations --disable-logging --disable-debug --disable-assertions --enable-mt --disable-params-check
+#
+# Memory domain: self
+#            component: self
+#             register: unlimited, cost: 0 nsec
+#           remote key: 8 bytes
+#
+#   Transport: self
+#
+#   Device: self
+#
+#      capabilities:
+#            bandwidth: 6911.00 MB/sec
+#              latency: 0 nsec
+#             overhead: 10 nsec
+#            put_short: <= 4294967295
+#            put_bcopy: unlimited
+#            get_bcopy: unlimited
+#             am_short: <= 8k
+#             am_bcopy: <= 8k
+#               domain: cpu
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 0
+#       device address: 0 bytes
+#        iface address: 8 bytes
+#       error handling: none
+#
+#
+# Memory domain: tcp
+n02p002
+#            component: tcp
+#
+#   Transport: tcp
+#
+#   Device: enp5s0f0
+#
+#      capabilities:
+#            bandwidth: 113.16 MB/sec
+#              latency: 5776 nsec
+#             overhead: 50000 nsec
+#             am_bcopy: <= 8k
+#           connection: to iface
+#             priority: 1
+#       device address: 4 bytes
+#        iface address: 2 bytes
+#       error handling: none
+#
+#   Device: ib0
+#
+#      capabilities:
+#            bandwidth: 6239.81 MB/sec
+#              latency: 5210 nsec
+#             overhead: 50000 nsec
+#             am_bcopy: <= 8k
+#           connection: to iface
+#             priority: 1
+#       device address: 4 bytes
+#        iface address: 2 bytes
+#       error handling: none
+#
+#
+# Memory domain: ib/mlx5_0
+#            component: ib
+#             register: unlimited, cost: 90 nsec
+#           remote key: 16 bytes
+#           local memory handle is required for zcopy
+#
+#   Transport: rc
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 700 nsec + 1 * N
+#             overhead: 75 nsec
+#            put_short: <= 124
+#            put_bcopy: <= 8k
+#            put_zcopy: <= 1g, up to 8 iov
+#  put_opt_zcopy_align: <= 512
+#        put_align_mtu: <= 4k
+#            get_bcopy: <= 8k
+#            get_zcopy: 65..1g, up to 8 iov
+#  get_opt_zcopy_align: <= 512
+#        get_align_mtu: <= 4k
+#             am_short: <= 122
+#             am_bcopy: <= 8190
+#             am_zcopy: <= 8190, up to 7 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 126
+#               domain: device
+#           atomic_add: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to ep
+#             priority: 20
+#       device address: 3 bytes
+#           ep address: 7 bytes
+#       error handling: peer failure
+#
+#
+#   Transport: rc_mlx5
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 700 nsec + 1 * N
+#             overhead: 40 nsec
+#            put_short: <= 220
+#            put_bcopy: <= 8k
+#            put_zcopy: <= 1g, up to 8 iov
+#  put_opt_zcopy_align: <= 512
+#        put_align_mtu: <= 4k
+#            get_bcopy: <= 8k
+#            get_zcopy: 65..1g, up to 8 iov
+#  get_opt_zcopy_align: <= 512
+#        get_align_mtu: <= 4k
+#             am_short: <= 234
+#             am_bcopy: <= 8190
+#             am_zcopy: <= 8190, up to 3 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 186
+#               domain: device
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to ep
+#             priority: 20
+#       device address: 3 bytes
+# UCT version=1.5.0 revision 02078b9
+# configured with: --build=x86_64-redhat-linux-gnu --host=x86_64-redhat-linux-gnu --program-prefix= --disable-dependency-tracking --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/libexec --localstatedir=/var --sharedstatedir=/var/lib --mandir=/usr/share/man --infodir=/usr/share/info --disable-optimizations --disable-logging --disable-debug --disable-assertions --enable-mt --disable-params-check
+#
+# Memory domain: self
+#            component: self
+#             register: unlimited, cost: 0 nsec
+#           remote key: 8 bytes
+#
+#   Transport: self
+#
+#   Device: self
+#
+#      capabilities:
+#            bandwidth: 6911.00 MB/sec
+#              latency: 0 nsec
+#             overhead: 10 nsec
+#            put_short: <= 4294967295
+#            put_bcopy: unlimited
+#            get_bcopy: unlimited
+#             am_short: <= 8k
+#             am_bcopy: <= 8k
+#               domain: cpu
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 0
+#       device address: 0 bytes
+#        iface address: 8 bytes
+#       error handling: none
+#
+#
+# Memory domain: tcp
+#            component: tcp
+#
+#   Transport: tcp
+#
+#   Device: enp5s0f0
+#
+#      capabilities:
+#            bandwidth: 113.16 MB/sec
+#              latency: 5776 nsec
+#             overhead: 50000 nsec
+#             am_bcopy: <= 8k
+#           connection: to iface
+#             priority: 1
+#       device address: 4 bytes
+#        iface address: 2 bytes
+#       error handling: none
+#
+#   Device: ib0
+#
+#      capabilities:
+#            bandwidth: 6239.81 MB/sec
+#              latency: 5210 nsec
+#             overhead: 50000 nsec
+#             am_bcopy: <= 8k
+#           connection: to iface
+#             priority: 1
+#       device address: 4 bytes
+#        iface address: 2 bytes
+#       error handling: none
+#
+#
+# Memory domain: ib/mlx5_0
+#            component: ib
+#             register: unlimited, cost: 90 nsec
+#           remote key: 16 bytes
+#           local memory handle is required for zcopy
+#
+#   Transport: rc
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 700 nsec + 1 * N
+#             overhead: 75 nsec
+#            put_short: <= 124
+#            put_bcopy: <= 8k
+#            put_zcopy: <= 1g, up to 8 iov
+#  put_opt_zcopy_align: <= 512
+#        put_align_mtu: <= 4k
+#            get_bcopy: <= 8k
+#            get_zcopy: 65..1g, up to 8 iov
+#  get_opt_zcopy_align: <= 512
+#        get_align_mtu: <= 4k
+#             am_short: <= 122
+#             am_bcopy: <= 8190
+#             am_zcopy: <= 8190, up to 7 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 126
+#               domain: device
+#           atomic_add: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to ep
+#             priority: 20
+#       device address: 3 bytes
+#           ep address: 7 bytes
+#       error handling: peer failure
+#
+#
+#   Transport: rc_mlx5
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 700 nsec + 1 * N
+#             overhead: 40 nsec
+#            put_short: <= 220
+#            put_bcopy: <= 8k
+#            put_zcopy: <= 1g, up to 8 iov
+#  put_opt_zcopy_align: <= 512
+#        put_align_mtu: <= 4k
+#            get_bcopy: <= 8k
+#            get_zcopy: 65..1g, up to 8 iov
+#  get_opt_zcopy_align: <= 512
+#        get_align_mtu: <= 4k
+#             am_short: <= 234
+#             am_bcopy: <= 8190
+#             am_zcopy: <= 8190, up to 3 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 186
+#               domain: device
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to ep
+#             priority: 20
+#       device address: 3 bytes
+#           ep address: 7 bytes
+#       error handling: buffer (zcopy), remote access, peer failure
+#
+#
+#   Transport: dc
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 760 nsec
+#             overhead: 75 nsec
+#            put_short: <= 108
+#            put_bcopy: <= 8k
+#            put_zcopy: <= 1g, up to 7 iov
+#  put_opt_zcopy_align: <= 512
+#        put_align_mtu: <= 4k
+#            get_bcopy: <= 8k
+#            get_zcopy: 65..1g, up to 7 iov
+#  get_opt_zcopy_align: <= 512
+#        get_align_mtu: <= 4k
+#             am_short: <= 106
+#             am_bcopy: <= 8190
+#             am_zcopy: <= 8190, up to 6 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 126
+#               domain: device
+#           atomic_add: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 5 bytes
+#       error handling: peer failure
+#
+#
+#   Transport: dc_mlx5
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 760 nsec
+#             overhead: 40 nsec
+#            put_short: <= 172
+#            put_bcopy: <= 8k
+#            put_zcopy: <= 1g, up to 8 iov
+#  put_opt_zcopy_align: <= 512
+#        put_align_mtu: <= 4k
+#            get_bcopy: <= 8k
+#            get_zcopy: 65..1g, up to 8 iov
+#  get_opt_zcopy_align: <= 512
+#        get_align_mtu: <= 4k
+#             am_short: <= 186
+#             am_bcopy: <= 8190
+#             am_zcopy: <= 8190, up to 3 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 138
+#               domain: device
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 5 bytes
+#       error handling: buffer (zcopy), remote access, peer failure
+#
+#
+#   Transport: ud
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 710 nsec
+#             overhead: 105 nsec
+#             am_short: <= 116
+#             am_bcopy: <= 4088
+#             am_zcopy: <= 4088, up to 7 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 116
+#           connection: to ep, to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 3 bytes
+#           ep address: 6 bytes
+#       error handling: peer failure
+#
+#
+#   Transport: ud_mlx5
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 710 nsec
+#             overhead: 80 nsec
+#             am_short: <= 180
+#             am_bcopy: <= 4088
+#             am_zcopy: <= 4088, up to 3 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 132
+#           connection: to ep, to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 3 bytes
+#           ep address: 6 bytes
+#       error handling: peer failure
+#
+#
+#   Transport: cm
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 5088.78 MB/sec
+#              latency: 700 nsec
+#             overhead: 1200 nsec
+#             am_bcopy: <= 214
+#           connection: to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 4 bytes
+#       error handling: none
+#
+#
+# Memory domain: rdmacm
+#            component: rdmacm
+#           supports client-server connection establishment via sockaddr
+#   < no supported devices found >
+#
+# Memory domain: sysv
+#            component: sysv
+#           ep address: 7 bytes
+#       error handling: buffer (zcopy), remote access, peer failure
+#
+#
+#   Transport: dc
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 760 nsec
+#             overhead: 75 nsec
+#            put_short: <= 108
+#            put_bcopy: <= 8k
+#            put_zcopy: <= 1g, up to 7 iov
+#  put_opt_zcopy_align: <= 512
+#        put_align_mtu: <= 4k
+#            get_bcopy: <= 8k
+#            get_zcopy: 65..1g, up to 7 iov
+#  get_opt_zcopy_align: <= 512
+#        get_align_mtu: <= 4k
+#             am_short: <= 106
+#             am_bcopy: <= 8190
+#             am_zcopy: <= 8190, up to 6 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 126
+#               domain: device
+#           atomic_add: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 5 bytes
+#       error handling: peer failure
+#
+#
+#   Transport: dc_mlx5
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 760 nsec
+#             overhead: 40 nsec
+#            put_short: <= 172
+#            put_bcopy: <= 8k
+#            put_zcopy: <= 1g, up to 8 iov
+#  put_opt_zcopy_align: <= 512
+#        put_align_mtu: <= 4k
+#            get_bcopy: <= 8k
+#            get_zcopy: 65..1g, up to 8 iov
+#  get_opt_zcopy_align: <= 512
+#        get_align_mtu: <= 4k
+#             am_short: <= 186
+#             am_bcopy: <= 8190
+#             am_zcopy: <= 8190, up to 3 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 138
+#               domain: device
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 5 bytes
+#       error handling: buffer (zcopy), remote access, peer failure
+#
+#
+#   Transport: ud
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 710 nsec
+#             overhead: 105 nsec
+#             am_short: <= 116
+#             am_bcopy: <= 4088
+#             am_zcopy: <= 4088, up to 7 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 116
+#           connection: to ep, to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 3 bytes
+#           ep address: 6 bytes
+#       error handling: peer failure
+#
+#
+#   Transport: ud_mlx5
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 6433.22 MB/sec
+#              latency: 710 nsec
+#             overhead: 80 nsec
+#             am_short: <= 180
+#             am_bcopy: <= 4088
+#             am_zcopy: <= 4088, up to 3 iov
+#   am_opt_zcopy_align: <= 512
+#         am_align_mtu: <= 4k
+#            am header: <= 132
+#           connection: to ep, to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 3 bytes
+#           ep address: 6 bytes
+#       error handling: peer failure
+#
+#
+#   Transport: cm
+#
+#   Device: mlx5_0:1
+#
+#      capabilities:
+#            bandwidth: 5088.78 MB/sec
+#              latency: 700 nsec
+#             overhead: 1200 nsec
+#             am_bcopy: <= 214
+#           connection: to iface
+#             priority: 20
+#       device address: 3 bytes
+#        iface address: 4 bytes
+#       error handling: none
+#
+#
+# Memory domain: rdmacm
+#            component: rdmacm
+#           supports client-server connection establishment via sockaddr
+#   < no supported devices found >
+#
+# Memory domain: sysv
+#            component: sysv
+#             allocate: unlimited
+#           remote key: 32 bytes
+#
+#   Transport: mm
+#
+#   Device: sysv
+#
+#      capabilities:
+#            bandwidth: 6911.00 MB/sec
+#              latency: 80 nsec
+#             overhead: 10 nsec
+#            put_short: <= 4294967295
+#            put_bcopy: unlimited
+#            get_bcopy: unlimited
+#             am_short: <= 92
+#             am_bcopy: <= 8k
+#               domain: cpu
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 0
+#       device address: 8 bytes
+#        iface address: 16 bytes
+#       error handling: none
+#
+#
+# Memory domain: posix
+#            component: posix
+#             allocate: unlimited
+#           remote key: 37 bytes
+#
+#   Transport: mm
+#
+#   Device: posix
+#
+#      capabilities:
+#            bandwidth: 6911.00 MB/sec
+#              latency: 80 nsec
+#             overhead: 10 nsec
+#            put_short: <= 4294967295
+#            put_bcopy: unlimited
+#            get_bcopy: unlimited
+#             am_short: <= 92
+#             am_bcopy: <= 8k
+#               domain: cpu
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 0
+#       device address: 8 bytes
+#        iface address: 16 bytes
+#       error handling: none
+#
+#
+# Memory domain: cma
+#            component: cma
+#             register: unlimited, cost: 9 nsec
+#
+#   Transport: cma
+#
+#   Device: cma
+#
+#      capabilities:
+#            bandwidth: 11145.00 MB/sec
+#              latency: 80 nsec
+#             overhead: 400 nsec
+#            put_zcopy: unlimited, up to 16 iov
+#  put_opt_zcopy_align: <= 1
+#        put_align_mtu: <= 1
+#            get_zcopy: unlimited, up to 16 iov
+#  get_opt_zcopy_align: <= 1
+#        get_align_mtu: <= 1
+#           connection: to iface
+#             priority: 0
+#       device address: 8 bytes
+#        iface address: 4 bytes
+#       error handling: none
+#
+#
+# Memory domain: knem
+#            component: knem
+#             register: unlimited, cost: 90 nsec
+#           remote key: 24 bytes
+#
+#   Transport: knem
+#
+#   Device: knem
+#
+#      capabilities:
+#            bandwidth: 12923.00 MB/sec
+#              latency: 80 nsec
+#             overhead: 250 nsec
+#            put_zcopy: unlimited, up to 16 iov
+#  put_opt_zcopy_align: <= 1
+#        put_align_mtu: <= 1
+#            get_zcopy: unlimited, up to 16 iov
+#  get_opt_zcopy_align: <= 1
+#        get_align_mtu: <= 1
+#           connection: to iface
+#             priority: 0
+#       device address: 8 bytes
+#        iface address: 0 bytes
+#       error handling: none
+#
+hca_id:	mlx5_0
+	transport:			InfiniBand (0)
+	fw_ver:				10.16.1058
+	node_guid:			001e:6703:00c0:f9bc
+	sys_image_guid:			001e:6703:00c0:f9bc
+	vendor_id:			0x02c9
+	vendor_part_id:			4113
+	hw_ver:				0x0
+	board_id:			INT0030100001
+	phys_port_cnt:			1
+	Device ports:
+		port:	1
+			state:			PORT_ACTIVE (4)
+			max_mtu:		4096 (5)
+			active_mtu:		4096 (5)
+			sm_lid:			1
+			port_lid:		225
+			port_lmc:		0x00
+			link_layer:		InfiniBand
+
+unlimited
+#             allocate: unlimited
+#           remote key: 32 bytes
+#
+#   Transport: mm
+#
+#   Device: sysv
+#
+#      capabilities:
+#            bandwidth: 6911.00 MB/sec
+#              latency: 80 nsec
+#             overhead: 10 nsec
+#            put_short: <= 4294967295
+#            put_bcopy: unlimited
+#            get_bcopy: unlimited
+#             am_short: <= 92
+#             am_bcopy: <= 8k
+#               domain: cpu
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 0
+#       device address: 8 bytes
+#        iface address: 16 bytes
+#       error handling: none
+#
+#
+# Memory domain: posix
+#            component: posix
+#             allocate: unlimited
+#           remote key: 37 bytes
+#
+#   Transport: mm
+#
+#   Device: posix
+#
+#      capabilities:
+#            bandwidth: 6911.00 MB/sec
+#              latency: 80 nsec
+#             overhead: 10 nsec
+#            put_short: <= 4294967295
+#            put_bcopy: unlimited
+#            get_bcopy: unlimited
+#             am_short: <= 92
+#             am_bcopy: <= 8k
+#               domain: cpu
+#           atomic_add: 32, 64 bit
+#           atomic_and: 32, 64 bit
+#            atomic_or: 32, 64 bit
+#           atomic_xor: 32, 64 bit
+#          atomic_fadd: 32, 64 bit
+#          atomic_fand: 32, 64 bit
+#           atomic_for: 32, 64 bit
+#          atomic_fxor: 32, 64 bit
+#          atomic_swap: 32, 64 bit
+#         atomic_cswap: 32, 64 bit
+#           connection: to iface
+#             priority: 0
+#       device address: 8 bytes
+#        iface address: 16 bytes
+#       error handling: none
+#
+#
+# Memory domain: cma
+#            component: cma
+#             register: unlimited, cost: 9 nsec
+#
+#   Transport: cma
+#
+#   Device: cma
+#
+#      capabilities:
+#            bandwidth: 11145.00 MB/sec
+#              latency: 80 nsec
+#             overhead: 400 nsec
+#            put_zcopy: unlimited, up to 16 iov
+#  put_opt_zcopy_align: <= 1
+#        put_align_mtu: <= 1
+#            get_zcopy: unlimited, up to 16 iov
+#  get_opt_zcopy_align: <= 1
+#        get_align_mtu: <= 1
+#           connection: to iface
+#             priority: 0
+#       device address: 8 bytes
+#        iface address: 4 bytes
+#       error handling: none
+#
+#
+# Memory domain: knem
+#            component: knem
+#             register: unlimited, cost: 90 nsec
+#           remote key: 24 bytes
+#
+#   Transport: knem
+#
+#   Device: knem
+#
+#      capabilities:
+#            bandwidth: 12923.00 MB/sec
+#              latency: 80 nsec
+#             overhead: 250 nsec
+#            put_zcopy: unlimited, up to 16 iov
+#  put_opt_zcopy_align: <= 1
+#        put_align_mtu: <= 1
+#            get_zcopy: unlimited, up to 16 iov
+#  get_opt_zcopy_align: <= 1
+#        get_align_mtu: <= 1
+#           connection: to iface
+#             priority: 0
+#       device address: 8 bytes
+#        iface address: 0 bytes
+#       error handling: none
+#
+hca_id:	mlx5_0
+	transport:			InfiniBand (0)
+	fw_ver:				10.16.1058
+	node_guid:			001e:6703:00c4:5c26
+	sys_image_guid:			001e:6703:00c4:5c26
+	vendor_id:			0x02c9
+	vendor_part_id:			4113
+	hw_ver:				0x0
+	board_id:			INT0030100001
+	phys_port_cnt:			1
+	Device ports:
+		port:	1
+			state:			PORT_ACTIVE (4)
+			max_mtu:		4096 (5)
+			active_mtu:		4096 (5)
+			sm_lid:			1
+			port_lid:		508
+			port_lmc:		0x00
+			link_layer:		InfiniBand
+
+unlimited

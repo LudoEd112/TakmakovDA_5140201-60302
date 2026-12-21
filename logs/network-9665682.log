@@ -1,0 +1,59 @@
+9665682 n02p[001-002]
+n02p001
+mpirun (Open MPI) 4.1.6
+
+Report bugs to http://www.open-mpi.org/community/help/
+Architecture:          x86_64
+CPU op-mode(s):        32-bit, 64-bit
+Byte Order:            Little Endian
+CPU(s):                56
+On-line CPU(s) list:   0-55
+Thread(s) per core:    2
+Core(s) per socket:    14
+Socket(s):             2
+NUMA node(s):          4
+Vendor ID:             GenuineIntel
+CPU family:            6
+Model:                 63
+Model name:            Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz
+Stepping:              2
+CPU MHz:               2601.000
+BogoMIPS:              5187.60
+Virtualization:        VT-x
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              256K
+L3 cache:              17920K
+NUMA node0 CPU(s):     0-6,28-34
+NUMA node1 CPU(s):     7-13,35-41
+NUMA node2 CPU(s):     14-20,42-48
+NUMA node3 CPU(s):     21-27,49-55
+n02p001
+n02p002
+[n02p002:23337] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p002:23337] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p001:11776] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p001:11776] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p002:23337] pml_ucx.c:268 mca_pml_ucx_close
+--------------------------------------------------------------------------
+No components were able to be opened in the pml framework.
+
+This typically means that either no components of this type were
+installed, or none of the installed components can be loaded.
+Sometimes this means that shared libraries required by these
+components are unable to be found/loaded.
+
+  Host:      n02p002
+  Framework: pml
+--------------------------------------------------------------------------
+[n02p002:23337] PML ucx cannot be selected
+Traceback (most recent call last):
+  File "/home/ipmmstudy1/tm3u32/lab2_final/scripts/series.py", line 93, in <module>
+    run(m,w,v,True)
+  File "/home/ipmmstudy1/tm3u32/lab2_final/scripts/series.py", line 32, in run
+    out=subprocess.check_output(cmd,text=True)
+  File "/opt/software/python/3.10.13/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/opt/software/python/3.10.13/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['mpirun', '--map-by', 'ppr:1:node', '--bind-to', 'core', '--mca', 'pml', 'ucx', '--mca', 'pml_ucx_verbose', '10', '--mca', 'pml_ucx_tls', 'any', '--mca', 'pml_ucx_devices', 'any', '--mca', 'btl', 'self,vader', '-x', 'UCX_TLS', '-x', 'UCX_LOG_LEVEL', '-x', 'UCX_LOG_FILE', '-np', '2', 'bin/cg_mpi', 'data/poisson_512.csr', '1e-10', '10000', 'results/network-9665682.txt']' returned non-zero exit status 1.

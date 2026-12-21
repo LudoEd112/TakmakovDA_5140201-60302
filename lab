@@ -1,0 +1,44 @@
+#!/bin/bash
+set -eo pipefail
+cd "$(dirname "$0")"
+type module >/dev/null 2>&1 || { echo "Используйте bash -l lab"; exit 1; }
+module load compiler/gcc/11 mpi/openmpi/4.1.6/gcc/11 python/3.10
+export PYTHON="${PYTHON:-$PWD/.venv-mpi/bin/python}"
+test -x "$PYTHON" || { echo "Нет $PYTHON"; exit 1; }
+mkdir -p results data logs
+send(){
+  local id
+  id=$(sbatch --parsable --partition=tornado-k40 --job-name="lab-$1" --output="logs/$1-%j.log" "${@:2}" job.sh "$1")
+  echo "${id%%;*}" >> logs/jobs
+  echo "$1 -> ${id%%;*}"
+}
+case "$1" in
+  quick) command -v mpirun; command -v mpicc; make -B
+    rm -f results/quick.ok results/network.ok
+    send quick -N1 -n4 -c1 --hint=nomultithread -t 00:25:00 ;;
+  network) test -f results/quick.ok || { echo 'Сначала quick'; exit 1; }
+    rm -f results/network.ok
+    send network -N2 -n2 --ntasks-per-node=1 -c1 -t 00:10:00 ;;
+  local|threads|c1|py1|remote|c2|py2)
+    test -f results/quick.ok || { echo 'Сначала quick'; exit 1; }
+    case "$1" in
+      local|threads) send threads -N1 -n1 -c48 -t 02:00:00 ;;
+    esac
+    for m in c1 py1; do
+      if [[ $1 == local || $1 == "$m" ]]; then send "$m" -N1 -n56 -c1 -t 04:00:00; fi
+    done
+    for m in c2 py2; do
+      if [[ $1 == remote || $1 == "$m" ]]; then
+        test -f results/network.ok || { echo 'Сначала network'; exit 1; }
+        send "$m" -N2 -n112 --ntasks-per-node=56 -c1 -t 04:00:00
+      fi
+    done ;;
+  status) squeue -u "$USER"; if test -s logs/jobs; then sacct -X -j "$(paste -sd, logs/jobs)" --format=JobID,JobName,State,Elapsed,ExitCode; fi
+    "$PYTHON" scripts/series.py status ;;
+  report) send report -N1 -n1 -c1 -t 00:15:00 ;;
+  pack) test -s README.md && test -s results/scaling.csv || exit 1
+    extra=()
+    if [[ -d results/figures ]]; then extra+=(results/figures); fi
+    tar -czf ../lab2_ready.tar.gz README.md Makefile lab job.sh src scripts bin results/*.jsonl results/*.csv results/*.svg results/tests/summary.json logs "${extra[@]}" ;;
+  *) echo 'bash lab quick|network|local|remote|status|report|pack'; exit 1 ;;
+esac

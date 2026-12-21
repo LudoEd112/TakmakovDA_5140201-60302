@@ -1,0 +1,191 @@
+9666133 n02p[001-002]
+n02p001
+mpirun (Open MPI) 4.1.6
+
+Report bugs to http://www.open-mpi.org/community/help/
+Architecture:          x86_64
+CPU op-mode(s):        32-bit, 64-bit
+Byte Order:            Little Endian
+CPU(s):                56
+On-line CPU(s) list:   0-55
+Thread(s) per core:    2
+Core(s) per socket:    14
+Socket(s):             2
+NUMA node(s):          4
+Vendor ID:             GenuineIntel
+CPU family:            6
+Model:                 63
+Model name:            Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz
+Stepping:              2
+CPU MHz:               2601.000
+BogoMIPS:              5187.60
+Virtualization:        VT-x
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              256K
+L3 cache:              17920K
+NUMA node0 CPU(s):     0-6,28-34
+NUMA node1 CPU(s):     7-13,35-41
+NUMA node2 CPU(s):     14-20,42-48
+NUMA node3 CPU(s):     21-27,49-55
+n02p001
+n02p002
+[n02p002:75716] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p002:75716] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p001:78886] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p001:78886] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p002:75716] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p002:75716] pml_ucx.c:289 mca_pml_ucx_init
+[n02p001:78886] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p001:78886] pml_ucx.c:289 mca_pml_ucx_init
+[n02p001:78886] pml_ucx.c:137 Pack worker address, size 237
+[n02p001:78886] pml_ucx.c:351 created ucp context 0x7b90e0, worker 0x2aed8ac87010
+[n02p001:78886] pml_ucx_component.c:147 returning priority 51
+[n02p002:75716] pml_ucx.c:137 Pack worker address, size 237
+[n02p002:75716] pml_ucx.c:351 created ucp context 0x1b5d1c0, worker 0x2b655c9b3010
+[n02p002:75716] pml_ucx_component.c:147 returning priority 51
+[n02p002:75716] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p002:75716] osc_ucx_component.c:222 returning priority 60
+[n02p001:78886] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p001:78886] osc_ucx_component.c:222 returning priority 60
+[n02p002:75716] pml_ucx.c:182 Got proc 1 address, size 237
+[n02p002:75716] pml_ucx.c:416 connecting to proc. 1
+[n02p001:78886] pml_ucx.c:182 Got proc 0 address, size 237
+[n02p001:78886] pml_ucx.c:416 connecting to proc. 0
+[n02p001:78886] pml_ucx.c:182 Got proc 1 address, size 237
+[n02p001:78886] pml_ucx.c:416 connecting to proc. 1
+[n02p002:75716] pml_ucx.c:182 Got proc 0 address, size 237
+[n02p002:75716] pml_ucx.c:416 connecting to proc. 0
+[n02p001:78886] common_ucx.c:468 disconnecting from rank 0
+[n02p001:78886] common_ucx.c:468 disconnecting from rank 1
+[n02p001:78886] common_ucx.c:432 waiting for 1 disconnect requests
+[n02p001:78886] common_ucx.c:432 waiting for 0 disconnect requests
+[n02p002:75716] common_ucx.c:468 disconnecting from rank 0
+[n02p002:75716] common_ucx.c:432 waiting for 1 disconnect requests
+[n02p002:75716] common_ucx.c:468 disconnecting from rank 1
+[n02p002:75716] common_ucx.c:432 waiting for 0 disconnect requests
+[n02p001:78886] pml_ucx.c:367 mca_pml_ucx_cleanup
+[n02p002:75716] pml_ucx.c:367 mca_pml_ucx_cleanup
+[n02p001:78886] pml_ucx.c:268 mca_pml_ucx_close
+[n02p002:75716] pml_ucx.c:268 mca_pml_ucx_close
+{"relative_residual": 9.717979472579569e-11, "relative_error": 5.441001678701274e-09, "passed": true}
+[n02p001:78912] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p001:78912] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p002:75742] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p002:75742] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p002:75742] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p002:75742] pml_ucx.c:289 mca_pml_ucx_init
+[n02p001:78912] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p001:78912] pml_ucx.c:289 mca_pml_ucx_init
+[n02p002:75742] pml_ucx.c:137 Pack worker address, size 237
+[n02p002:75742] pml_ucx.c:351 created ucp context 0x204c1e0, worker 0x2b9d7ed99010
+[n02p002:75742] pml_ucx_component.c:147 returning priority 51
+[n02p001:78912] pml_ucx.c:137 Pack worker address, size 237
+[n02p001:78912] pml_ucx.c:351 created ucp context 0x118f0a0, worker 0x2b787fe9c010
+[n02p001:78912] pml_ucx_component.c:147 returning priority 51
+[n02p002:75742] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p002:75742] osc_ucx_component.c:222 returning priority 60
+[n02p002:75742] pml_ucx.c:182 Got proc 1 address, size 237
+[n02p002:75742] pml_ucx.c:416 connecting to proc. 1
+[n02p001:78912] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p001:78912] osc_ucx_component.c:222 returning priority 60
+[n02p001:78912] pml_ucx.c:182 Got proc 0 address, size 237
+[n02p001:78912] pml_ucx.c:416 connecting to proc. 0
+[n02p001:78912] pml_ucx.c:182 Got proc 1 address, size 237
+[n02p001:78912] pml_ucx.c:416 connecting to proc. 1
+[n02p002:75742] pml_ucx.c:182 Got proc 0 address, size 237
+[n02p002:75742] pml_ucx.c:416 connecting to proc. 0
+[n02p001:78912] common_ucx.c:468 disconnecting from rank 0
+[n02p001:78912] common_ucx.c:468 disconnecting from rank 1
+[n02p001:78912] common_ucx.c:432 waiting for 1 disconnect requests
+[n02p001:78912] common_ucx.c:432 waiting for 0 disconnect requests
+[n02p002:75742] common_ucx.c:468 disconnecting from rank 0
+[n02p002:75742] common_ucx.c:432 waiting for 1 disconnect requests
+[n02p002:75742] common_ucx.c:468 disconnecting from rank 1
+[n02p002:75742] common_ucx.c:432 waiting for 0 disconnect requests
+[n02p001:78912] pml_ucx.c:367 mca_pml_ucx_cleanup
+[n02p002:75742] pml_ucx.c:367 mca_pml_ucx_cleanup
+[n02p001:78912] pml_ucx.c:268 mca_pml_ucx_close
+[n02p002:75742] pml_ucx.c:268 mca_pml_ucx_close
+{"method": "c_mpi", "n": 262144, "nnz": 1308672, "workers": 2, "iterations": 854, "seconds": 0.905022691, "relative_residual": 9.726503182437454e-09, "converged": true, "tol": 1e-08, "maxit": 10000, "matrix": "poisson_512.csr", "variant": "halo", "slurm_job_id": "9666133", "slurm_nodes": "n02p[001-002]", "launcher": "mpirun --map-by ppr:1:node --bind-to core --mca pml ucx --mca pml_ucx_verbose 10 --mca pml_ucx_tls any --mca pml_ucx_devices any --mca btl self,vader -x UCX_TLS -x UCX_NET_DEVICES -x UCX_LOG_LEVEL -x UCX_LOG_FILE -np", "repetition": 1}
+[n02p001:78932] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p001:78932] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p001:78932] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p001:78932] pml_ucx.c:289 mca_pml_ucx_init
+[n02p001:78932] pml_ucx.c:137 Pack worker address, size 237
+[n02p001:78932] pml_ucx.c:351 created ucp context 0x195c660, worker 0x19cbcc0
+[n02p001:78932] pml_ucx_component.c:147 returning priority 51
+[n02p002:75766] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p002:75766] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p002:75766] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p002:75766] pml_ucx.c:289 mca_pml_ucx_init
+[n02p002:75766] pml_ucx.c:137 Pack worker address, size 237
+[n02p002:75766] pml_ucx.c:351 created ucp context 0x10629b0, worker 0x10d27e0
+[n02p002:75766] pml_ucx_component.c:147 returning priority 51
+[n02p002:75766] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p002:75766] osc_ucx_component.c:222 returning priority 60
+[n02p002:75766] pml_ucx.c:182 Got proc 1 address, size 237
+[n02p002:75766] pml_ucx.c:416 connecting to proc. 1
+[n02p001:78932] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p001:78932] osc_ucx_component.c:222 returning priority 60
+[n02p001:78932] pml_ucx.c:182 Got proc 0 address, size 237
+[n02p001:78932] pml_ucx.c:416 connecting to proc. 0
+[n02p001:78932] pml_ucx.c:182 Got proc 1 address, size 237
+[n02p001:78932] pml_ucx.c:416 connecting to proc. 1
+[n02p002:75766] pml_ucx.c:182 Got proc 0 address, size 237
+[n02p002:75766] pml_ucx.c:416 connecting to proc. 0
+[n02p001:78932] common_ucx.c:468 disconnecting from rank 0
+[n02p001:78932] common_ucx.c:468 disconnecting from rank 1
+[n02p001:78932] common_ucx.c:432 waiting for 1 disconnect requests
+[n02p001:78932] common_ucx.c:432 waiting for 0 disconnect requests
+[n02p002:75766] common_ucx.c:468 disconnecting from rank 0
+[n02p002:75766] common_ucx.c:432 waiting for 1 disconnect requests
+[n02p002:75766] common_ucx.c:468 disconnecting from rank 1
+[n02p002:75766] common_ucx.c:432 waiting for 0 disconnect requests
+[n02p001:78932] pml_ucx.c:367 mca_pml_ucx_cleanup
+[n02p002:75766] pml_ucx.c:367 mca_pml_ucx_cleanup
+[n02p001:78932] pml_ucx.c:268 mca_pml_ucx_close
+[n02p002:75766] pml_ucx.c:268 mca_pml_ucx_close
+{"relative_residual": 9.717976521513703e-11, "relative_error": 5.441001783714636e-09, "passed": true}
+[n02p001:78959] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p001:78959] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p001:78959] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p001:78959] pml_ucx.c:289 mca_pml_ucx_init
+[n02p002:75796] common_ucx.c:174 using OPAL memory hooks as external events
+[n02p002:75796] pml_ucx.c:197 mca_pml_ucx_open: UCX version 1.5.0
+[n02p002:75796] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p002:75796] pml_ucx.c:289 mca_pml_ucx_init
+[n02p001:78959] pml_ucx.c:137 Pack worker address, size 237
+[n02p001:78959] pml_ucx.c:351 created ucp context 0x15faec0, worker 0x166a520
+[n02p001:78959] pml_ucx_component.c:147 returning priority 51
+[n02p002:75796] pml_ucx.c:137 Pack worker address, size 237
+[n02p002:75796] pml_ucx.c:351 created ucp context 0x16f49f0, worker 0x1764820
+[n02p002:75796] pml_ucx_component.c:147 returning priority 51
+[n02p001:78959] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p001:78959] osc_ucx_component.c:222 returning priority 60
+[n02p001:78959] pml_ucx.c:182 Got proc 0 address, size 237
+[n02p001:78959] pml_ucx.c:416 connecting to proc. 0
+[n02p002:75796] common_ucx.c:264 ucx is enabled on any transport or device
+[n02p002:75796] osc_ucx_component.c:222 returning priority 60
+[n02p002:75796] pml_ucx.c:182 Got proc 1 address, size 237
+[n02p002:75796] pml_ucx.c:416 connecting to proc. 1
+[n02p001:78959] pml_ucx.c:182 Got proc 1 address, size 237
+[n02p001:78959] pml_ucx.c:416 connecting to proc. 1
+[n02p002:75796] pml_ucx.c:182 Got proc 0 address, size 237
+[n02p002:75796] pml_ucx.c:416 connecting to proc. 0
+[n02p001:78959] common_ucx.c:468 disconnecting from rank 0
+[n02p001:78959] common_ucx.c:468 disconnecting from rank 1
+[n02p001:78959] common_ucx.c:432 waiting for 1 disconnect requests
+[n02p001:78959] common_ucx.c:432 waiting for 0 disconnect requests
+[n02p002:75796] common_ucx.c:468 disconnecting from rank 0
+[n02p002:75796] common_ucx.c:432 waiting for 1 disconnect requests
+[n02p002:75796] common_ucx.c:468 disconnecting from rank 1
+[n02p002:75796] common_ucx.c:432 waiting for 0 disconnect requests
+[n02p001:78959] pml_ucx.c:367 mca_pml_ucx_cleanup
+[n02p002:75796] pml_ucx.c:367 mca_pml_ucx_cleanup
+[n02p001:78959] pml_ucx.c:268 mca_pml_ucx_close
+[n02p002:75796] pml_ucx.c:268 mca_pml_ucx_close
+{"method": "python_mpi", "n": 262144, "nnz": 1308672, "workers": 2, "iterations": 854, "seconds": 1.198065582, "relative_residual": 9.72650315475378e-09, "converged": true, "tol": 1e-08, "maxit": 10000, "matrix": "poisson_512.csr", "variant": "halo", "slurm_job_id": "9666133", "slurm_nodes": "n02p[001-002]", "launcher": "mpirun --map-by ppr:1:node --bind-to core --mca pml ucx --mca pml_ucx_verbose 10 --mca pml_ucx_tls any --mca pml_ucx_devices any --mca btl self,vader -x UCX_TLS -x UCX_NET_DEVICES -x UCX_LOG_LEVEL -x UCX_LOG_FILE -np", "repetition": 1}
+c_mpi halo {2: 0.905022691} speedup -
+python_mpi halo {2: 1.198065582} speedup -
+SUCCESS network

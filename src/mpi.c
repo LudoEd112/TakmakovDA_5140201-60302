@@ -2,6 +2,7 @@
 #include <mpi.h>
 #define COMMON_MPI
 #include "common.h"
+#include "halo.h"
 static double global_dot(double *x,double *y,int n) {double s=dot_rows(x,y,0,n),g;MPI_Allreduce(&s,&g,1,MPI_DOUBLE,MPI_SUM,MPI_COMM_WORLD);return g;}
 int main(int argc,char **argv) {
     MPI_Init(&argc,&argv);int rank,size;MPI_Comm_rank(MPI_COMM_WORLD,&rank);MPI_Comm_size(MPI_COMM_WORLD,&size);
@@ -24,9 +25,10 @@ int main(int argc,char **argv) {
     if(!rank) release(&full);
     double *x=mem(a.n,sizeof(double)),*r=mem(a.n,sizeof(double)),*p=mem(a.n,sizeof(double)),*q=mem(a.n,sizeof(double)),*all=mem(n,sizeof(double));
     memcpy(r,a.b,a.n*sizeof(double));memcpy(p,r,a.n*sizeof(double));
+    Halo h=plan(&a,n,rank,size,displs,counts);
     MPI_Barrier(MPI_COMM_WORLD);double start=MPI_Wtime(),rr=global_dot(r,r,a.n),bn=sqrt(rr),scale=bn>0?bn:1;int it=0;
     while(sqrt(rr)>tol*scale && it<maxit) {
-        MPI_Allgatherv(p,a.n,MPI_DOUBLE,all,counts,displs,MPI_DOUBLE,MPI_COMM_WORLD);mv_rows(&a,all,q,0,a.n);
+        exchange(&h,p,all);mv_rows(&a,all,q,0,a.n);
         double pq=global_dot(p,q,a.n);if(!isfinite(pq)||pq<=0||!isfinite(rr)) MPI_Abort(MPI_COMM_WORLD,4);
         double alpha=rr/pq;for(int i=0;i<a.n;i++){x[i]+=alpha*p[i];r[i]-=alpha*q[i];}
         double nr=global_dot(r,r,a.n);it++;
@@ -39,6 +41,7 @@ int main(int argc,char **argv) {
     double res=sqrt(global_dot(q,q,a.n))/scale;
     if(!isfinite(res)) MPI_Abort(MPI_COMM_WORLD,4);
     if(!rank){save_x(argv[4],all,n);summary("c_mpi",n,nnz,size,it,elapsed,res,tol,maxit);}
+    close_plan(&h);
     free(x);free(r);free(p);free(q);free(all);release(&a);free(counts);free(displs);free(nzcounts);free(nzdispls);
     MPI_Finalize();return res<=tol?0:3;
 }

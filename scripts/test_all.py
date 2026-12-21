@@ -18,9 +18,9 @@ a=p.parse_args()
 out="results/tests"
 if not os.path.isdir(out):
     os.makedirs(out)
-subprocess.check_call([sys.executable,"scripts/generate.py","--suite","tests"])
+subprocess.check_call([sys.executable,"scripts/generate.py","--suite","cases"])
 records=[]
-for path in sorted(glob.glob("tests/*.csr")):
+for path in sorted(glob.glob("cases/*.csr")):
     base=os.path.basename(path)
     bad=base in ("negative_curvature.csr","malformed.csr")
     with open(path) as f:
